@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@100..800&family=Indie+Flower&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import "tailwindcss";
+/* Global styles */
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color: #ffffff;
+  background-color: #020617;
+}
+
+
+
+::after,
+::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 1.3px;
+  scrollbar-width: none;
+
+
+}
+
+/* Reset browser defaults */
+* {
+  box-sizing: border-box;
+}
+
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* Form controls inherit the application font */
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Consistent keyboard accessibility */
+/* 
+
+/* Text selection */
+::selection {
+  background: rgba(99, 102, 241, 0.35);
+  color: #ffffff;
+}
+
+
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: none;
+}
+
+/* Internet Explorer / legacy Edge */
+* {
+  -ms-overflow-style: none;
+}
+.special_heading {
+  font-family: "Indie Flower", cursive;
+  letter-spacing: 2.5px;
+}
+/* DOCX PREVIEW CONTAINER */
+
+.docx-preview-container {
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background: #f1f5f9;
+}
+
+.docx-preview-container .docx-wrapper {
+  background: #f1f5f9 !important;
+  padding: 8px !important;
+}
+
+.docx-preview-container .docx {
+  background: white !important;
+  margin: 0 auto 10px auto !important;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.08);
+}
+
+/* Keep DOCX preview within the panel */
+
+.docx-preview-container section {
+  max-width: 100%;
+}
+
+/* Responsive preview */
+
+@media (max-width: 1023px) {
+  main.h-screen {
+    height: auto;
+    min-height: 100vh;
+    overflow: auto;
+  }
+}
